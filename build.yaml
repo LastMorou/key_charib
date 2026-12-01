@@ -1,9 +1,9 @@
 # ZMK firmware build matrix
 include:
-  - board: nice_nano@2.0.0//zmk
+  - board: nice_nano_v2
     shield: charybdis_left
-  - board: nice_nano@2.0.0//zmk
+  - board: nice_nano_v2
     shield: charybdis_right
     snippet: studio-rpc-usb-uart
-  - board: nice_nano@2.0.0//zmk
+  - board: nice_nano_v2
     shield: settings_reset
